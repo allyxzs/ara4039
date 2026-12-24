@@ -1,7 +1,0 @@
-name: ara4039
-version: 1.0.0
-description: ARA 4039 Guide Baby Shower celebration agent (Crystal core, trilingual, local-first)
-authors:
-  - Allyson
-crystal: '>= 1.10.0'
-license: MIT
